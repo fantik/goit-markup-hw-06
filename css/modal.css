@@ -25,7 +25,8 @@
 
 .modal {
   position: relative;
-  width: 408px;
+  width: calc(100% - 32px);
+  max-width: 408px;
   padding: 40px 24px;
   background-color: #fcfcfc;
   border-radius: 4px;

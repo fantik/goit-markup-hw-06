@@ -1,13 +1,11 @@
 .hero {
-  max-width: 1440px;
-  padding-top: 188px;
-  padding-bottom: 188px;
-  margin-right: auto;
-  margin-left: auto;
+  min-height: 432px;
+  padding-top: 100px;
+  padding-bottom: 100px;
   background-color: var(--navy-blue);
   background-image:
     linear-gradient(rgb(46 47 66 / 70%), rgb(46 47 66 / 70%)),
-    url('../images/hero.jpg');
+    url('../images/hero-mobile.jpg');
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -20,10 +18,10 @@
 }
 
 .hero-title {
-  max-width: 496px;
-  margin-bottom: 48px;
-  font-size: 56px;
-  line-height: 1.07;
+  max-width: 240px;
+  margin-bottom: 16px;
+  font-size: 36px;
+  line-height: 1.11;
   letter-spacing: 0.02em;
   text-align: center;
   color: var(--white);
@@ -48,4 +46,66 @@
 .hero-button:hover,
 .hero-button:focus {
   background-color: var(--ocean);
+}
+
+@media screen and (max-width: 767px) and (min-resolution: 192dpi) {
+  .hero {
+    background-image:
+      linear-gradient(rgb(46 47 66 / 70%), rgb(46 47 66 / 70%)),
+      url('../images/hero-mobile@2x.jpg');
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .hero {
+    min-height: 436px;
+    padding-top: 120px;
+    padding-bottom: 120px;
+    background-image:
+      linear-gradient(rgb(46 47 66 / 70%), rgb(46 47 66 / 70%)),
+      url('../images/hero-tablet.jpg');
+  }
+
+  .hero-title {
+    max-width: 496px;
+    margin-bottom: 40px;
+    font-size: 48px;
+    line-height: 1.08;
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1157px) and (min-resolution: 192dpi) {
+  .hero {
+    background-image:
+      linear-gradient(rgb(46 47 66 / 70%), rgb(46 47 66 / 70%)),
+      url('../images/hero-tablet@2x.jpg');
+  }
+}
+
+@media screen and (min-width: 1158px) {
+  .hero {
+    max-width: 1440px;
+    min-height: 600px;
+    padding-top: 188px;
+    padding-bottom: 188px;
+    margin-right: auto;
+    margin-left: auto;
+    background-image:
+      linear-gradient(rgb(46 47 66 / 70%), rgb(46 47 66 / 70%)),
+      url('../images/hero-desktop.jpg');
+  }
+
+  .hero-title {
+    margin-bottom: 48px;
+    font-size: 56px;
+    line-height: 1.07;
+  }
+}
+
+@media screen and (min-width: 1158px) and (min-resolution: 192dpi) {
+  .hero {
+    background-image:
+      linear-gradient(rgb(46 47 66 / 70%), rgb(46 47 66 / 70%)),
+      url('../images/hero-desktop@2x.jpg');
+  }
 }

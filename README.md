@@ -4,6 +4,8 @@ A one-page website for a digital studio called WebStudio. The page introduces th
 
 It is written in HTML and CSS. There is nothing to install. Open `index.html` in a browser to see the page.
 
-Styles live in the `css` folder. The main file is `main.css` -п it only pulls in the other style files. This version adds icons from an SVG sprite, a photo background on the intro, shadows on the team and portfolio cards, a text overlay on portfolio cards, and the same hover color on links, buttons, and social icons.
+Styles live in the `css` folder. The main file is `main.css` — it only pulls in the other style files. This version adapts the page for phones, tablets, and desktops. The layout changes at 768px and 1158px.
 
-The page has a header with navigation and contacts, a short intro, a features section, a team section with photos, a portfolio section, and a footer.
+On a phone the header shows a menu button. The menu is hidden at first and appears when it gets the class `is-open`. Photos and the intro background use sharper files on high-density screens.
+
+The page has a header with navigation and contacts, a short intro, a features section, a team section with photos, a portfolio section, and a footer. The order form opens in a modal window.

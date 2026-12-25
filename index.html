@@ -37,6 +37,16 @@
             </li>
           </ul>
         </nav>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-controls="mobile-menu"
+        >
+          <svg class="menu-toggle-icon" width="24" height="24">
+            <use href="./images/icons.svg#icon-menu"></use>
+          </svg>
+        </button>
         <address class="contacts">
           <ul class="contacts-list">
             <li class="contacts-item">
@@ -130,6 +140,7 @@
             <li class="team-item">
               <img
                 src="./images/team-1.jpg"
+                srcset="./images/team-1.jpg 1x, ./images/team-1@2x.jpg 2x"
                 width="264"
                 height="260"
                 alt="Mark Guerrero"
@@ -172,6 +183,7 @@
             <li class="team-item">
               <img
                 src="./images/team-2.jpg"
+                srcset="./images/team-2.jpg 1x, ./images/team-2@2x.jpg 2x"
                 width="264"
                 height="260"
                 alt="Tom Ford"
@@ -214,6 +226,7 @@
             <li class="team-item">
               <img
                 src="./images/team-3.jpg"
+                srcset="./images/team-3.jpg 1x, ./images/team-3@2x.jpg 2x"
                 width="264"
                 height="260"
                 alt="Camila Garcia"
@@ -256,6 +269,7 @@
             <li class="team-item">
               <img
                 src="./images/team-4.jpg"
+                srcset="./images/team-4.jpg 1x, ./images/team-4@2x.jpg 2x"
                 width="264"
                 height="260"
                 alt="Daniel Wilson"
@@ -309,6 +323,10 @@
               <div class="portfolio-thumb">
                 <img
                   src="./images/portfolio-1.jpg"
+                  srcset="
+                    ./images/portfolio-1.jpg    1x,
+                    ./images/portfolio-1@2x.jpg 2x
+                  "
                   width="360"
                   height="300"
                   alt="Banking App"
@@ -328,6 +346,10 @@
               <div class="portfolio-thumb">
                 <img
                   src="./images/portfolio-2.jpg"
+                  srcset="
+                    ./images/portfolio-2.jpg    1x,
+                    ./images/portfolio-2@2x.jpg 2x
+                  "
                   width="360"
                   height="300"
                   alt="Cashless Payment"
@@ -347,6 +369,10 @@
               <div class="portfolio-thumb">
                 <img
                   src="./images/portfolio-3.jpg"
+                  srcset="
+                    ./images/portfolio-3.jpg    1x,
+                    ./images/portfolio-3@2x.jpg 2x
+                  "
                   width="360"
                   height="300"
                   alt="Meditation App"
@@ -366,6 +392,10 @@
               <div class="portfolio-thumb">
                 <img
                   src="./images/portfolio-4.jpg"
+                  srcset="
+                    ./images/portfolio-4.jpg    1x,
+                    ./images/portfolio-4@2x.jpg 2x
+                  "
                   width="360"
                   height="300"
                   alt="Taxi Service"
@@ -385,6 +415,10 @@
               <div class="portfolio-thumb">
                 <img
                   src="./images/portfolio-5.jpg"
+                  srcset="
+                    ./images/portfolio-5.jpg    1x,
+                    ./images/portfolio-5@2x.jpg 2x
+                  "
                   width="360"
                   height="300"
                   alt="Screen Illustrations"
@@ -404,6 +438,10 @@
               <div class="portfolio-thumb">
                 <img
                   src="./images/portfolio-6.jpg"
+                  srcset="
+                    ./images/portfolio-6.jpg    1x,
+                    ./images/portfolio-6@2x.jpg 2x
+                  "
                   width="360"
                   height="300"
                   alt="Online Courses"
@@ -496,6 +534,68 @@
       </div>
     </footer>
     <!-- #endregion Footer  -->
+    <!-- #region Mobile menu  -->
+    <div class="mobile-menu" id="mobile-menu">
+      <button class="mobile-menu-close" type="button" aria-label="Close menu">
+        <svg class="mobile-menu-close-icon" width="8" height="8">
+          <use href="./images/icons.svg#icon-close"></use>
+        </svg>
+      </button>
+      <nav class="mobile-menu-nav">
+        <ul class="mobile-menu-list">
+          <li>
+            <a class="mobile-menu-link link current" href="#features"
+              >Features</a
+            >
+          </li>
+          <li>
+            <a class="mobile-menu-link link" href="#team">Team</a>
+          </li>
+          <li>
+            <a class="mobile-menu-link link" href="#portfolio">Portfolio</a>
+          </li>
+        </ul>
+      </nav>
+      <address class="mobile-menu-contacts">
+        <a class="mobile-menu-phone link" href="tel:+110001111111"
+          >+11 (000) 111-11-11</a
+        >
+        <a class="mobile-menu-email link" href="mailto:info@devstudio.com"
+          >info@devstudio.com</a
+        >
+      </address>
+      <ul class="mobile-menu-socials">
+        <li>
+          <a class="mobile-menu-social-link" href="#" aria-label="Instagram">
+            <svg class="mobile-menu-social-icon" width="24" height="24">
+              <use href="./images/icons.svg#icon-instagram"></use>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a class="mobile-menu-social-link" href="#" aria-label="Twitter">
+            <svg class="mobile-menu-social-icon" width="24" height="24">
+              <use href="./images/icons.svg#icon-twitter"></use>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a class="mobile-menu-social-link" href="#" aria-label="Facebook">
+            <svg class="mobile-menu-social-icon" width="24" height="24">
+              <use href="./images/icons.svg#icon-facebook"></use>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a class="mobile-menu-social-link" href="#" aria-label="LinkedIn">
+            <svg class="mobile-menu-social-icon" width="24" height="24">
+              <use href="./images/icons.svg#icon-linkedin"></use>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <!-- #endregion Mobile menu  -->
     <!-- #region Modal  -->
     <div class="backdrop" id="modal">
       <div class="modal">
