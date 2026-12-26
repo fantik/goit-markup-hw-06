@@ -1,4 +1,6 @@
 .team {
+  padding-top: 96px;
+  padding-bottom: 96px;
   background-color: var(--cloud);
 }
 
@@ -73,11 +75,16 @@
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 32px 24px;
+    gap: 64px 24px;
   }
 }
 
 @media screen and (min-width: 1158px) {
+  .team {
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
+
   .team-list {
     flex-wrap: nowrap;
     gap: 24px;

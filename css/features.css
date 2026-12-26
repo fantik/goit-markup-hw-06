@@ -1,11 +1,12 @@
+.features {
+  padding-top: 96px;
+  padding-bottom: 96px;
+}
+
 .features-list {
   display: flex;
   flex-direction: column;
   gap: 72px;
-}
-
-.features-item {
-  text-align: center;
 }
 
 .features-icon-wrap {
@@ -18,10 +19,12 @@
   font-size: 36px;
   line-height: 1.11;
   letter-spacing: 0.02em;
+  text-align: center;
   color: var(--navy-blue);
 }
 
 .features-text {
+  font-weight: 500;
   font-size: 16px;
   line-height: 1.5;
   letter-spacing: 0.02em;
@@ -31,16 +34,24 @@
   .features-list {
     flex-direction: row;
     flex-wrap: wrap;
-    gap: 24px;
+    gap: 72px 24px;
   }
 
   .features-item {
     width: calc((100% - 24px) / 2);
+  }
+
+  .features-subtitle {
     text-align: left;
   }
 }
 
 @media screen and (min-width: 1158px) {
+  .features {
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
+
   .features-list {
     flex-wrap: nowrap;
     gap: 24px;
@@ -69,5 +80,9 @@
     font-weight: 500;
     font-size: 20px;
     line-height: 1.2;
+  }
+
+  .features-text {
+    font-weight: 400;
   }
 }

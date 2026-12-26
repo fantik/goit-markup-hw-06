@@ -26,8 +26,8 @@
 .modal {
   position: relative;
   width: calc(100% - 32px);
-  max-width: 408px;
-  padding: 40px 24px;
+  max-width: 288px;
+  padding: 40px 16px;
   background-color: #fcfcfc;
   border-radius: 4px;
   box-shadow:
@@ -226,4 +226,11 @@
 .modal-submit:hover,
 .modal-submit:focus {
   background-color: var(--ocean);
+}
+
+@media screen and (min-width: 768px) {
+  .modal {
+    max-width: 408px;
+    padding: 40px 24px;
+  }
 }
